@@ -1,0 +1,5 @@
+{
+  "name": "rmdata-plugins",
+  "owner": { "name": "rmDATA" },
+  "plugins": [{ "name": "set-task", "source": "./set-task" }]
+}

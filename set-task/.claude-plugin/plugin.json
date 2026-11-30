@@ -1,0 +1,5 @@
+{
+  "name": "set-task",
+  "version": "0.1.0",
+  "description": "/set-task <name> sets 'x-litellm-tags: task:<name>' in ANTHROPIC_CUSTOM_HEADERS at runtime"
+}
