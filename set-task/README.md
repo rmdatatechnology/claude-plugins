@@ -15,7 +15,7 @@ Managed settings (organization admin):
 ```json
 {
   "extraKnownMarketplaces": {
-    "rmdata-plugins": { "source": { "source": "github", "repo": "<owner>/claude-plugins" } }
+    "rmdata-plugins": { "source": { "source": "github", "repo": "rmdatatechnology/claude-plugins" } }
   },
   "enabledPlugins": { "set-task@rmdata-plugins": true }
 }
@@ -24,5 +24,5 @@ Managed settings (organization admin):
 By hand, at the prompt of a terminal session:
 
 ```
-/plugin install set-task --marketplace <owner>/claude-plugins
+/plugin install set-task --marketplace rmdatatechnology/claude-plugins
 ```
